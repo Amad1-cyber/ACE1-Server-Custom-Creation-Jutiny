@@ -1,0 +1,11 @@
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.dat
+*.zip
+*.log
+Config.js
+world-and-shard.sql
+__pycache__/

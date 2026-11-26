@@ -1,0 +1,10 @@
+{
+  "Name": "JutinyRules",
+  "Author": "Jutiny",
+  "Description": "Jutiny: story caps and alignment, corpse timing, Northeast Commons housing, Okrog graveyard quest and Sword of Obedience.",
+  "Version": "1.2",
+  "Priority": 0,
+  "Enabled": true,
+  "HotReload": false,
+  "RegisterCommands": false
+}

@@ -1,0 +1,11 @@
+{
+    "ServerName":  "Jutiny",
+    "Version":  "v0.05",
+    "Build":  6,
+    "PublicIP":  "YOUR_PUBLIC_IP",
+    "Port":  9000,
+    "SplashCharacterSelectionText":  "Jutiny",
+    "DatabaseVersion":  "0.05.6",
+    "Status":  "Active",
+    "LastDeployed":  "2026-10-25T04:44:28.7811809Z"
+}
